@@ -1,0 +1,20 @@
+sounds needed
+generic gun
+shot gun
+sniper crack
+no ammo click
+slash
+wet footsteps
+grass footsteps
+rock footsteps
+slug reload
+magazine reload
+game over
+explosion
+shell casing
+music
+pick up
+hit
+switch weapon
+hurt
+wind rain
