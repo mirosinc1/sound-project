@@ -1,19 +1,19 @@
 sounds needed
-generic gun
-shot gun
-sniper crack
-no ammo click
-slash
-wet footsteps
-grass footsteps
-rock footsteps
-slug reload
-magazine reload
+generic gun y
+shot gun a
+sniper crack a
+no ammo click m
+slash m
+wet footsteps m
+grass footsteps m
+rock footsteps m
+slug reload a
+magazine reload 
 game over
-explosion
+explosion a
 shell casing
 music
-pick up
+pick up m
 hit
 switch weapon
 hurt
